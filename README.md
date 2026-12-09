@@ -1,5 +1,7 @@
 # Knolens Admin
 
+Live: https://knolens-admin.netlify.app
+
 A store admin dashboard for Knolens, a camera, lens and drone shop. It uses the same look as the Knolens storefront: Raleway, the brand red `#c50000`, square corners and plenty of white space.
 
 All orders, customers and products are mock data in JSON files in `data/`. `lib/data.ts` holds the types and works out the figures from them. There is no backend.
