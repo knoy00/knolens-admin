@@ -1,0 +1,252 @@
+[
+  {
+    "code": "EOS-R5-II",
+    "name": "Canon EOS R5 Mark II",
+    "category": "cameras",
+    "type": "Mirrorless camera",
+    "price": 4299,
+    "image": "/images/p/eos-r5-ii.webp",
+    "stock": 0,
+    "reorderAt": 5
+  },
+  {
+    "code": "EOS-R6-II",
+    "name": "Canon EOS R6 Mark II",
+    "category": "cameras",
+    "type": "Mirrorless camera",
+    "price": 2299,
+    "image": "/images/p/eos-r6-ii.webp",
+    "stock": 12,
+    "reorderAt": 5
+  },
+  {
+    "code": "EOS-R5-C",
+    "name": "Canon EOS R5 C",
+    "category": "cameras",
+    "type": "Cinema camera",
+    "price": 3899,
+    "image": "/images/p/eos-r5c-1.webp",
+    "stock": 12,
+    "reorderAt": 5
+  },
+  {
+    "code": "EOS-R50",
+    "name": "Canon EOS R50",
+    "category": "cameras",
+    "type": "Mirrorless camera",
+    "price": 679,
+    "image": "/images/p/eos-r50.webp",
+    "stock": 18,
+    "reorderAt": 10
+  },
+  {
+    "code": "EOS-R100",
+    "name": "Canon EOS R100",
+    "category": "cameras",
+    "type": "Mirrorless camera",
+    "price": 599,
+    "image": "/images/p/eos-r100.webp",
+    "stock": 39,
+    "reorderAt": 10
+  },
+  {
+    "code": "EOS-T7",
+    "name": "Canon EOS Rebel T7",
+    "category": "cameras",
+    "type": "DSLR camera",
+    "price": 479,
+    "image": "/images/p/eos-rebel-t7.webp",
+    "stock": 22,
+    "reorderAt": 10
+  },
+  {
+    "code": "RF200-800",
+    "name": "Canon RF 200-800mm",
+    "category": "lenses",
+    "type": "Telephoto zoom",
+    "price": 1899,
+    "image": "/images/p/rf-200-800-1.webp",
+    "stock": 3,
+    "reorderAt": 5
+  },
+  {
+    "code": "RF24-70",
+    "name": "Canon RF 24-70mm f/2.8L",
+    "category": "lenses",
+    "type": "Standard zoom",
+    "price": 2399,
+    "image": "/images/p/rf-24-70.webp",
+    "stock": 12,
+    "reorderAt": 5
+  },
+  {
+    "code": "RF28-70",
+    "name": "Canon RF 28-70mm f/2L",
+    "category": "lenses",
+    "type": "Standard zoom",
+    "price": 2999,
+    "image": "/images/p/rf-28-70.webp",
+    "stock": 8,
+    "reorderAt": 5
+  },
+  {
+    "code": "RF70-200",
+    "name": "Canon RF 70-200mm f/2.8L",
+    "category": "lenses",
+    "type": "Telephoto zoom",
+    "price": 2799,
+    "image": "/images/p/rf-70-200.webp",
+    "stock": 21,
+    "reorderAt": 5
+  },
+  {
+    "code": "RF100-500",
+    "name": "Canon RF 100-500mm",
+    "category": "lenses",
+    "type": "Telephoto zoom",
+    "price": 2899,
+    "image": "/images/p/rf-100-500.webp",
+    "stock": 1,
+    "reorderAt": 5
+  },
+  {
+    "code": "RF28",
+    "name": "Canon RF 28mm f/2.8",
+    "category": "lenses",
+    "type": "Pancake prime",
+    "price": 299,
+    "image": "/images/p/rf-28-1.webp",
+    "stock": 25,
+    "reorderAt": 10
+  },
+  {
+    "code": "EF11-24",
+    "name": "Canon EF 11-24mm f/4L",
+    "category": "lenses",
+    "type": "Wide zoom",
+    "price": 2999,
+    "image": "/images/p/ef-11-24-1.webp",
+    "stock": 4,
+    "reorderAt": 5
+  },
+  {
+    "code": "EF8-15",
+    "name": "Canon EF 8-15mm Fisheye",
+    "category": "lenses",
+    "type": "Fisheye zoom",
+    "price": 1249,
+    "image": "/images/p/ef-8-15-1.webp",
+    "stock": 11,
+    "reorderAt": 10
+  },
+  {
+    "code": "EF600",
+    "name": "Canon EF 600mm f/4L",
+    "category": "lenses",
+    "type": "Super telephoto",
+    "price": 12999,
+    "image": "/images/p/ef-600-1.webp",
+    "stock": 2,
+    "reorderAt": 2
+  },
+  {
+    "code": "RF1200",
+    "name": "Canon RF 1200mm f/8L",
+    "category": "lenses",
+    "type": "Super telephoto",
+    "price": 19999,
+    "image": "/images/p/rf-1200-1.webp",
+    "stock": 1,
+    "reorderAt": 2
+  },
+  {
+    "code": "DJI-AIR-3S",
+    "name": "DJI Air 3S",
+    "category": "drones",
+    "type": "Travel drone",
+    "price": 1099,
+    "image": "/images/p/air-3s.png",
+    "stock": 21,
+    "reorderAt": 10
+  },
+  {
+    "code": "DJI-MINI-4-PRO",
+    "name": "DJI Mini 4 Pro",
+    "category": "drones",
+    "type": "Mini drone",
+    "price": 759,
+    "image": "/images/p/mini-4-pro-1.png",
+    "stock": 32,
+    "reorderAt": 10
+  },
+  {
+    "code": "DJI-AIR-3",
+    "name": "DJI Air 3",
+    "category": "drones",
+    "type": "Travel drone",
+    "price": 1099,
+    "image": "/images/p/air-3.png",
+    "stock": 39,
+    "reorderAt": 10
+  },
+  {
+    "code": "DJI-MAVIC-3-PRO",
+    "name": "DJI Mavic 3 Pro",
+    "category": "drones",
+    "type": "Pro drone",
+    "price": 2199,
+    "image": "/images/p/mavic-3-pro.png",
+    "stock": 8,
+    "reorderAt": 5
+  },
+  {
+    "code": "DJI-AVATA-2",
+    "name": "DJI Avata 2",
+    "category": "drones",
+    "type": "FPV drone",
+    "price": 999,
+    "image": "/images/p/avata-2.png",
+    "stock": 12,
+    "reorderAt": 10
+  },
+  {
+    "code": "DJI-MINI-3",
+    "name": "DJI Mini 3",
+    "category": "drones",
+    "type": "Mini drone",
+    "price": 469,
+    "image": "/images/p/mini-3.png",
+    "stock": 14,
+    "reorderAt": 10
+  },
+  {
+    "code": "DJI-NEO",
+    "name": "DJI Neo",
+    "category": "drones",
+    "type": "Pocket drone",
+    "price": 199,
+    "image": "/images/p/neo.png",
+    "stock": 16,
+    "reorderAt": 10
+  },
+  {
+    "code": "DJI-INSPIRE-3",
+    "name": "DJI Inspire 3",
+    "category": "drones",
+    "type": "Cinema drone",
+    "price": 16499,
+    "image": "/images/p/inspire-3.png",
+    "stock": 0,
+    "reorderAt": 2
+  },
+  {
+    "code": "DJI-RC-2",
+    "name": "DJI RC 2 Controller",
+    "category": "accessories",
+    "type": "Controller",
+    "price": 279,
+    "image": "/images/p/rc-2.png",
+    "stock": 40,
+    "reorderAt": 10
+  }
+]
