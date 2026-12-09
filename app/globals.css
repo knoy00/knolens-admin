@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: var(--ff-raleway), ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #c50000;
+  --color-brand-dark: #a00000;
+  --color-mist: #f4f4f2;
+}
+
+html { scroll-behavior: smooth; }
+body { font-feature-settings: 'lnum' 1, 'tnum' 1; }
+::selection { background: var(--color-brand); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+
+@keyframes grow-up { from { transform: scaleY(0) } to { transform: scaleY(1) } }
+.anim-grow { transform-box: fill-box; transform-origin: bottom; animation: grow-up .7s cubic-bezier(.2,.7,.2,1) both; }
+
+@keyframes fill-bar { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+.anim-fill { transform-origin: left; animation: fill-bar .9s cubic-bezier(.4,0,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
